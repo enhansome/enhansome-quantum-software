@@ -36,7 +36,7 @@ Clone this repository into your qBraid account:
 * [Contributing](#contributing)
 * [License](#license)
 
-For a curated list of learning resources please check out [desireevl's repo](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,313 | 🐛 35 | 📅 2024-07-24.
+For a curated list of learning resources please check out [desireevl's repo](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,315 | 🐛 35 | 📅 2024-07-24.
 
 ## Quantum full-stack libraries
 
@@ -46,8 +46,8 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **C++**
 
-* [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) ⭐ 1,211 | 🐛 588 | 🌐 C++ | 📅 2026-11-29 - Platform for accelerated quantum-classical applications on GPUs, CPUs and QPUs.
-* [qpp](https://github.com/softwareQinc/qpp) ⭐ 679 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - Quantum++ is a modern C++ general purpose quantum computing library, composed solely of template header files.
+* [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) ⭐ 1,211 | 🐛 591 | 🌐 C++ | 📅 2026-12-01 - Platform for accelerated quantum-classical applications on GPUs, CPUs and QPUs.
+* [qpp](https://github.com/softwareQinc/qpp) ⭐ 678 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - Quantum++ is a modern C++ general purpose quantum computing library, composed solely of template header files.
 * [staq](https://github.com/softwareqinc/staq) ⭐ 188 | 🐛 15 | 🌐 OpenQASM | 📅 2026-10-28 - Full stack quantum processing toolkit ([arXiv paper](https://arxiv.org/abs/1912.06070)).
 * [avaloni](https://github.com/avalon-lang/avaloni) ⭐ 22 | 🐛 0 | 🌐 C++ | 📅 2018-12-16 - Programming language (interpreter) for classical-quantum hybrid computers.
 * [Qristal](https://github.com/qbrilliance/qristal) ⭐ 13 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-10-20 - Quantum Brilliance's hybrid quantum-classical C++/Python development platform ([docs](https://qristal.readthedocs.io); [core module](https://github.com/qbrilliance/qristal-core) ⭐ 4 | 🐛 0 | 🌐 C++ | 📅 2025-10-20).
@@ -59,18 +59,18 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [Cirq](https://github.com/quantumlib/Cirq) ⭐ 5,105 | 🐛 116 | 🌐 Python | 📅 2026-11-26 - Framework for creating, editing, and invoking Noisy Intermediate Scale Quantum (NISQ) circuits.
+* [Cirq](https://github.com/quantumlib/Cirq) ⭐ 5,105 | 🐛 122 | 🌐 Python | 📅 2026-12-01 - Framework for creating, editing, and invoking Noisy Intermediate Scale Quantum (NISQ) circuits.
 * [Forest](https://github.com/rigetticomputing/pyquil) ⭐ 1,499 | 🐛 252 | 🌐 Python | 📅 2026-11-24 - [Rigetti](https://www.rigetti.com/)'s software library for writing, simulating, compiling and executing quantum programs.
-* [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) ⭐ 1,211 | 🐛 588 | 🌐 C++ | 📅 2026-11-29 - Platform for accelerated quantum-classical applications on GPUs, CPUs and QPUs.
-* [ProjectQ](https://github.com/ProjectQ-Framework/ProjectQ) ⭐ 974 | 🐛 47 | 🌐 Python | 📅 2026-11-16 - Hardware-agnostic framework with compiler and simulator with emulation capabilities.
+* [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) ⭐ 1,211 | 🐛 591 | 🌐 C++ | 📅 2026-12-01 - Platform for accelerated quantum-classical applications on GPUs, CPUs and QPUs.
+* [ProjectQ](https://github.com/ProjectQ-Framework/ProjectQ) ⭐ 974 | 🐛 47 | 🌐 Python | 📅 2026-11-30 - Hardware-agnostic framework with compiler and simulator with emulation capabilities.
 * [Strawberry Fields](https://github.com/xanaduai/strawberryfields) ⚠️ Archived - [Xanadu](https://www.xanadu.ai)'s software library for photonic quantum computing.
-* [Ocean](https://github.com/dwavesystems/dwave-ocean-sdk) ⭐ 546 | 🐛 26 | 🌐 Python | 📅 2026-11-27 - [D-Wave System](https://www.dwavesys.com/home)'s suite of tools for solving hard problems with quantum computers.
+* [Ocean](https://github.com/dwavesystems/dwave-ocean-sdk) ⭐ 546 | 🐛 27 | 🌐 Python | 📅 2026-11-27 - [D-Wave System](https://www.dwavesys.com/home)'s suite of tools for solving hard problems with quantum computers.
 * [Tequila](https://github.com/aspuru-guzik-group/tequila) ⭐ 443 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - Extensible Quantum Information and Learning Architecture developed by Alan Aspuru-Guzik's group (UofT).
 * [blueqat](https://github.com/Blueqat/Blueqat) ⭐ 388 | 🐛 1 | 🌐 Python | 📅 2026-09-20 - Quantum computing SDK.
-* [Braket](https://github.com/amazon-braket/amazon-braket-sdk-python) ⭐ 373 | 🐛 33 | 🌐 Python | 📅 2026-11-23 - [Amazon's](https://aws.amazon.com/braket/) fully managed quantum computing service for building quantum algorithms.
-* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 59 | 🌐 Python | 📅 2026-11-27 - An open-source framework for quantum simulation, self-hosted quantum hardware control and calibration.
+* [Braket](https://github.com/amazon-braket/amazon-braket-sdk-python) ⭐ 373 | 🐛 33 | 🌐 Python | 📅 2026-11-30 - [Amazon's](https://aws.amazon.com/braket/) fully managed quantum computing service for building quantum algorithms.
+* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 60 | 🌐 Python | 📅 2026-11-27 - An open-source framework for quantum simulation, self-hosted quantum hardware control and calibration.
 * [TensorCircuit](https://github.com/tencent-quantum-lab/tensorcircuit) ⭐ 361 | 🐛 26 | 🌐 Python | 📅 2025-10-22 - Tensor network based quantum software framework for the NISQ era.
-* [Qrisp](https://qrisp.eu/) - A high-level programming language and framework for creating and compiling quantum algorithms ([GitHub](https://github.com/eclipse-qrisp/Qrisp) ⭐ 318 | 🐛 221 | 🌐 Python | 📅 2026-11-27).
+* [Qrisp](https://qrisp.eu/) - A high-level programming language and framework for creating and compiling quantum algorithms ([GitHub](https://github.com/eclipse-qrisp/Qrisp) ⭐ 319 | 🐛 223 | 🌐 Python | 📅 2026-12-01).
 * [Perceval](https://github.com/Quandela/Perceval) ⭐ 213 | 🐛 9 | 🌐 Python | 📅 2026-11-25 - [Quandela](https://www.quandela.com)'s software library for programming realistic photonic quantum computers.
 * [Tangelo](https://github.com/goodchemistryco/Tangelo) ⚠️ Archived and [Tangelo-Examples](https://github.com/goodchemistryco/Tangelo-Examples/) ⚠️ Archived - Toolkit for quantum chemistry simulation workflows on quantum computers, maintained by [SandboxAQ](https://www.sandboxaq.com/).
 * [OpenQL](https://github.com/QE-Lab/OpenQL) ⭐ 110 | 🐛 51 | 🌐 C++ | 📅 2024-09-03 - Compiler framework with algorithm libraries, optimizer, scheduler, QEC, mapping, micro-code generator.
@@ -107,7 +107,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **C**
 
-* [QuEST](https://github.com/aniabrown/QuEST) ⭐ 501 | 🐛 65 | 🌐 C++ | 📅 2026-10-13 -  Quantum Exact Simulation Toolkit is a high performance multicore simulator of universal quantum circuits.
+* [QuEST](https://github.com/aniabrown/QuEST) ⭐ 501 | 🐛 66 | 🌐 C++ | 📅 2026-10-13 -  Quantum Exact Simulation Toolkit is a high performance multicore simulator of universal quantum circuits.
 * [TNQVM](https://github.com/ornl-qci/tnqvm) ⭐ 48 | 🐛 6 | 🌐 C++ | 📅 2025-03-05 - Tensor Network QPU Simulator for Eclipse [XACC](https://github.com/ORNL-QCI/xacc) ⭐ 3 | 🐛 7 | 🌐 C++ | 📅 2025-01-17.
 * [QuaC](https://github.com/0tt3r/QuaC) ⭐ 30 | 🐛 1 | 🌐 C | 📅 2024-07-04 - Parallel time-dependent open quantum systems solver.
 
@@ -123,16 +123,16 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 * [Qiskit Aer](https://github.com/Qiskit/qiskit-aer) ⭐ 718 | 🐛 248 | 🌐 C++ | 📅 2026-11-24 - High performance simulator for quantum circuits that includes noise models (supported by IBM).
 * [qsim](https://github.com/quantumlib/qsim) ⭐ 716 | 🐛 49 | 🌐 C++ | 📅 2026-11-20 - Open-source, GPU-enabled C++ and Python library for fast state-vector simulation of quantum circuits.
-* [Quantum++](https://github.com/softwareqinc/qpp) ⭐ 679 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - High-performance general purpose quantum simulator (can simulate d-dimensional qudits) ([paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208073)).
-* [Intel Quantum Simulator](https://github.com/intel/intel-qs) ⭐ 263 | 🐛 21 | 🌐 C++ | 📅 2026-11-13 - Distributed qubit register quantum simulator using OpenMP and MPI.
+* [Quantum++](https://github.com/softwareqinc/qpp) ⭐ 678 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - High-performance general purpose quantum simulator (can simulate d-dimensional qudits) ([paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208073)).
+* [Intel Quantum Simulator](https://github.com/intel/intel-qs) ⭐ 263 | 🐛 15 | 🌐 C++ | 📅 2026-11-30 - Distributed qubit register quantum simulator using OpenMP and MPI.
 * [Qrack](https://github.com/vm6502q/qrack) ⭐ 236 | 🐛 11 | 🌐 C++ | 📅 2026-11-29 - Comprehensive qubit and gate implementation for developing universal virtual quantum processors.
 * [MQT DDSIM](https://github.com/cda-tum/mqt-ddsim) ⭐ 166 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - Quantum circuit simulator using decision diagrams as a datastructure. Python interface and Qiskit backend via the [`mqt.ddsim`](https://pypi.org/p/mqt.ddsim) Python package.
-* [PennyLane Lightning](https://github.com/PennyLaneAI/pennylane-lightning) ⭐ 150 | 🐛 49 | 🌐 C++ | 📅 2026-11-27 - Fast state-vector simulator written in C++. GPU support. Python interface via [PennyLane](https://pennylane.ai).
+* [PennyLane Lightning](https://github.com/PennyLaneAI/pennylane-lightning) ⭐ 150 | 🐛 48 | 🌐 C++ | 📅 2026-11-30 - Fast state-vector simulator written in C++. GPU support. Python interface via [PennyLane](https://pennylane.ai).
 * [tweedledum](https://github.com/boschmitt/tweedledum) ⭐ 109 | 🐛 29 | 🌐 C++ | 📅 2026-07-16 - Library for synthesis, compilation, and optimization of quantum circuits.
-* [QCSim](https://github.com/aromanro/QCSim) ⭐ 108 | 🐛 3 | 🌐 C++ | 📅 2026-11-29 - Quantum computing simulator with many algorithms as examples and tests ([blog post](https://compphys.go.ro/quantum-computing-simulator/)).
+* [QCSim](https://github.com/aromanro/QCSim) ⭐ 108 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - Quantum computing simulator with many algorithms as examples and tests ([blog post](https://compphys.go.ro/quantum-computing-simulator/)).
 * [Huawei HiQsimulator](https://github.com/Huawei-HiQ/HiQsimulator) ⚠️ Archived - Single-amplitude, Full-amplitude and Error-correction circuit simulation engine.
 * [QCEAD](https://github.com/llens/QuantumComputingEvolutionaryAlgorithmDesign) ⭐ 23 | 🐛 2 | 🌐 Python | 📅 2026-05-19 - C++ program to both simulate a quantum computer and use parallel evolutionary techniques to design algorithms.
-* [QPlayer](https://github.com/eQuantumOS/QPlayer) ⭐ 12 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 - Light-weight, scalable and fast quantum Schrödinger simulator ([paper](https://onlinelibrary.wiley.com/doi/full/10.4218/etrij.2021-0442)).
+* [QPlayer](https://github.com/eQuantumOS/QPlayer) ⭐ 12 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - Light-weight, scalable and fast quantum Schrödinger simulator ([paper](https://onlinelibrary.wiley.com/doi/full/10.4218/etrij.2021-0442)).
 * [qSim](https://github.com/haykkh/qSim) ⭐ 10 | 🐛 0 | 🌐 C++ | 📅 2022-08-15 - High level, elementary simulation library.
 * [qFlex](https://github.com/ngnrsaa/qflex) ⭐ 0 | 🐛 0 | 📅 2026-01-19 - Flexible high-performance simulator for verifying and benchmarking quantum circuits implemented on real hardware.
 
@@ -151,7 +151,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 **JavaScript**
 
 * [Quirk](https://github.com/Strilanc/Quirk) ⭐ 1,122 | 🐛 54 | 🌐 JavaScript | 📅 2024-07-16 - Drag-and-drop quantum circuit simulator in your browser.
-* [Quantum Circuit Simulator](https://github.com/perak/quantum-circuit) ⭐ 275 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-11 - Smoothly runs 20+ qubit simulations in browser or on node.js server.
+* [Quantum Circuit Simulator](https://github.com/perak/quantum-circuit) ⭐ 274 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-11 - Smoothly runs 20+ qubit simulations in browser or on node.js server.
 * [Quantum-computing-playground](https://github.com/gwroblew/Quantum-Computing-Playground) ⭐ 113 | 🐛 3 | 🌐 JavaScript | 📅 2016-08-12 - Browser-based simple IDE interface to run, visualize and debug quantum programs.
 * [Quantum tensors](https://github.com/Quantum-Game/quantum-tensors) ⭐ 59 | 🐛 3 | 🌐 TypeScript | 📅 2023-01-07 - JavaScript / TypeScript package for sparse tensor operations on complex numbers for quantum computing.
 * [jsquil](https://github.com/mapmeld/jsquil) ⭐ 51 | 🐛 0 | 🌐 JavaScript | 📅 2020-06-24 - JavaScript interface for writing [Quil](https://en.wikipedia.org/wiki/Quil_\(instruction_set_architecture\)) programs.
@@ -161,7 +161,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 * [Yao.jl](https://github.com/QuantumBFS/Yao.jl) ⭐ 1,050 | 🐛 32 | 🌐 Julia | 📅 2026-11-24 - Extensible, Efficient Quantum Algorithm Design for Humans.
 * [QuantumClifford.jl](https://github.com/QuantumSavory/QuantumClifford.jl) ⭐ 186 | 🐛 161 | 🌐 Julia | 📅 2026-11-11 - Simulate Clifford circuits, graph states, and other quantum Stabilizer formalism tools.
-* [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) ⭐ 176 | 🐛 31 | 🌐 Julia | 📅 2026-11-15 - High-performance, GPU-ready and autodiff-friendly simulations of open quantum systems.
+* [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) ⭐ 176 | 🐛 32 | 🌐 Julia | 📅 2026-11-15 - High-performance, GPU-ready and autodiff-friendly simulations of open quantum systems.
 * [IonSim.jl](https://github.com/HaeffnerLab/IonSim.jl) ⭐ 81 | 🐛 17 | 🌐 Julia | 📅 2025-11-04 - Simulate the dynamics of a configuration of trapped ions interacting with laser light.
 * [PauliStrings.jl](https://github.com/nicolasloizeau/PauliStrings.jl) ⭐ 74 | 🐛 18 | 🌐 Julia | 📅 2026-09-24 - Many-body simulations in the Pauli strings representation.
 * [KadanoffBaym.jl](https://github.com/NonequilibriumDynamics/KadanoffBaym.jl) ⭐ 33 | 🐛 0 | 🌐 Julia | 📅 2026-11-12 - Adaptive many-body time evolution of non-equilibrium Green functions.
@@ -174,15 +174,15 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [Stim](https://github.com/quantumlib/Stim) ⭐ 859 | 🐛 115 | 🌐 C++ | 📅 2026-10-29 - Fast stabilizer circuit simulator.
+* [Stim](https://github.com/quantumlib/Stim) ⭐ 859 | 🐛 118 | 🌐 C++ | 📅 2026-10-29 - Fast stabilizer circuit simulator.
 * [qsim](https://github.com/quantumlib/qsim) ⭐ 716 | 🐛 49 | 🌐 C++ | 📅 2026-11-20 - Open-source, GPU-enabled C++ and Python library for fast state-vector simulation of quantum circuits.
-* [quimb](https://github.com/jcmgray/quimb) ⭐ 677 | 🐛 70 | 🌐 Python | 📅 2026-11-19 - Easy but fast python library for quantum information and many-body calculations, including with tensor networks.
+* [quimb](https://github.com/jcmgray/quimb) ⭐ 677 | 🐛 71 | 🌐 Python | 📅 2026-11-19 - Easy but fast python library for quantum information and many-body calculations, including with tensor networks.
 * [Quintuple](https://github.com/corbett/QuantumComputing) ⭐ 633 | 🐛 3 | 🌐 Python | 📅 2022-12-29 - Simulating the 5-qubit processor of the [IBM Quantum Experience](https://quantumexperience.ng.bluemix.net/qx/experience).
-* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 59 | 🌐 Python | 📅 2026-11-27 - Framework for quantum simulation with hardware acceleration using just-in-time compilation.
+* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 60 | 🌐 Python | 📅 2026-11-27 - Framework for quantum simulation with hardware acceleration using just-in-time compilation.
 * [QuNetSim](https://github.com/tqsd/QuNetSim) ⭐ 148 | 🐛 23 | 🌐 Python | 📅 2024-04-02 - Quantum network simulation framework.
-* [Tsim](https://github.com/QuEraComputing/tsim) ⭐ 138 | 🐛 15 | 🌐 Python | 📅 2026-11-27 - GPU-accelerated universal quantum circuit sampler via ZX-calculus stabilizer-rank decomposition ([Stim](https://github.com/quantumlib/Stim) ⭐ 859 | 🐛 115 | 🌐 C++ | 📅 2026-10-29-like API, with non-Clifford support).
+* [Tsim](https://github.com/QuEraComputing/tsim) ⭐ 138 | 🐛 15 | 🌐 Python | 📅 2026-11-27 - GPU-accelerated universal quantum circuit sampler via ZX-calculus stabilizer-rank decomposition ([Stim](https://github.com/quantumlib/Stim) ⭐ 859 | 🐛 118 | 🌐 C++ | 📅 2026-10-29-like API, with non-Clifford support).
 * [SimulaQron](https://github.com/StephanieWehner/SimulaQron) ⭐ 135 | 🐛 15 | 🌐 Python | 📅 2026-05-15 - Application level simulator of a quantum network.
-* [Graphix](https://github.com/TeamGraphix/graphix) ⭐ 121 | 🐛 26 | 🌐 Python | 📅 2026-11-26 - Measurement-Based Quantum Computing (MBQC) compiler, simulator and QPU interface.
+* [Graphix](https://github.com/TeamGraphix/graphix) ⭐ 121 | 🐛 27 | 🌐 Python | 📅 2026-11-26 - Measurement-Based Quantum Computing (MBQC) compiler, simulator and QPU interface.
 * [The Walrus](https://github.com/xanaduAI/thewalrus) ⚠️ Archived - [Xanadu](https://www.xanadu.ai)'s library for simulating Gaussian Boson Sampling.
 * [QCompute](https://github.com/baidu/QCompute) ⭐ 103 | 🐛 3 | 🌐 Python | 📅 2023-12-18 - [Baidu](http://research.baidu.com/Research_Areas/index-view?id=75)'s software development kit for designing quantum circuits and simulating on a high-performance simulator.
 * [Piquasso](https://github.com/Budapest-Quantum-Computing-Group/piquasso) ⭐ 67 | 🐛 14 | 🌐 Python | 📅 2026-11-26 - A photonic quantum computing simulator library written in Python/C++.
@@ -201,7 +201,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 * [MISTIQS](https://github.com/USCCACS/MISTIQS) ⭐ 17 | 🐛 1 | 🌐 Python | 📅 2021-06-02 - Generating/compiling/executing quantum circuits for simulating quantum many-body dynamics of systems.
 * [quantum-computing](https://github.com/QuantumSystems/quantum-computing) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-10-01 - Functionally complete simulator for universal quantum computing in Python
 * [SeQuencing](https://github.com/sequencing-dev/sequencing) ⭐ 15 | 🐛 6 | 🌐 Python | 📅 2022-09-09 - Construct and simulate realistic quantum control sequences using QuTiP.
-* [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - Quantum simulation of coupled Kuramoto-XY oscillators on IBM hardware, with Rust-accelerated Hamiltonian construction, synchronisation witnesses, and Lindblad open-system dynamics.
+* [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) ⭐ 4 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - Quantum simulation of coupled Kuramoto-XY oscillators on IBM hardware, with Rust-accelerated Hamiltonian construction, synchronisation witnesses, and Lindblad open-system dynamics.
 * [SOQCS](https://github.com/SOQCSAdmin/SOQCS) ⭐ 4 | 🐛 0 | 🌐 C++ | 📅 2024-01-02 - Library to define, simulate, and study non-ideal quantum optical circuits (API provided both in Python and C++).
 * [Dynamiqs](https://www.dynamiqs.org/) - High-performance quantum systems simulation with JAX (GPU-accelerated & differentiable).
 * [QuTiP](http://qutip.org/) - User-friendly and efficient numerical simulations of a wide variety of open quantum systems.
@@ -220,7 +220,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 ## Quantum Analog Hamiltonian
 
-* [Pulser](https://github.com/pasqal-io/Pulser) ⭐ 259 | 🐛 52 | 🌐 Python | 📅 2026-11-26 - Python library for pulse-level/analog control of neutral atom devices.
+* [Pulser](https://github.com/pasqal-io/Pulser) ⭐ 260 | 🐛 47 | 🌐 Python | 📅 2026-11-30 - Python library for pulse-level/analog control of neutral atom devices.
 * [Bloqade](https://github.com/QuEraComputing/Bloqade.jl) ⭐ 214 | 🐛 85 | 🌐 Julia | 📅 2026-04-08 - Package for the quantum computation and quantum simulation based on the neutral-atom architecture.
 
 ## Quantum annealing
@@ -244,7 +244,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 * [dimod](https://github.com/dwavesystems/dimod) ⭐ 141 | 🐛 161 | 🌐 Python | 📅 2026-11-20 - Shared API for Ising and QUBO problems.
 * [dwave-system](https://github.com/dwavesystems/dwave-system) ⭐ 100 | 🐛 88 | 🌐 Python | 📅 2026-11-13 - API for easily incorporating D-Wave quantum annealers as samplers in the [Ocean](https://ocean.dwavesys.com/) software stack.
 * [dwave\_networkx](https://github.com/dwavesystems/dwave_networkx) ⭐ 93 | 🐛 37 | 🌐 Python | 📅 2026-11-25 - Exploration and analysis of network graphs.
-* [dwave-cloud-client](https://github.com/dwavesystems/dwave-cloud-client) ⭐ 65 | 🐛 82 | 🌐 Python | 📅 2026-11-13 - Min. implementation of the REST interface to communicate with D-Wave's Solver API.
+* [dwave-cloud-client](https://github.com/dwavesystems/dwave-cloud-client) ⭐ 65 | 🐛 80 | 🌐 Python | 📅 2026-11-30 - Min. implementation of the REST interface to communicate with D-Wave's Solver API.
 * [dwave\_neal](https://github.com/dwavesystems/dwave-neal) ⭐ 65 | 🐛 5 | 🌐 Python | 📅 2022-11-25 - Implementation of a simulated annealing sampler.
 * [qubo-nn](https://github.com/instance01/qubo-nn/) ⭐ 58 | 🐛 0 | 🌐 Python | 📅 2021-09-29 - Classifying, auto-encoding and reverse-engineering QUBO matrices. Also includes 20 problem formulations.
 * [minorminer](https://github.com/dwavesystems/minorminer) ⭐ 53 | 🐛 34 | 🌐 Python | 📅 2026-11-23 - Heuristic tool for minor graph embedding.
@@ -277,16 +277,16 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [OpenFermion](https://github.com/quantumlib/OpenFermion) ⭐ 1,752 | 🐛 26 | 🌐 Python | 📅 2026-11-22 - Compiling and analyzing quantum algorithm for quantum chemistry simulations.
-* [QPanda](https://github.com/OriginQ/QPanda-2) ⭐ 1,206 | 🐛 19 | 🌐 C++ | 📅 2024-11-13 - QPanda is a quantum computing framework that can be used to build, run, and optimize quantum algorithms.
+* [OpenFermion](https://github.com/quantumlib/OpenFermion) ⭐ 1,752 | 🐛 27 | 🌐 Python | 📅 2026-11-22 - Compiling and analyzing quantum algorithm for quantum chemistry simulations.
+* [QPanda](https://github.com/OriginQ/QPanda-2) ⭐ 1,205 | 🐛 19 | 🌐 C++ | 📅 2024-11-13 - QPanda is a quantum computing framework that can be used to build, run, and optimize quantum algorithms.
 * [Paddle Quantum](https://github.com/PaddlePaddle/Quantum) ⭐ 653 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2023-04-24 - Quantum machine learning platform to construct & train quantum neural networks, developed by Baidu.
 * [Qiskit Nature](https://github.com/Qiskit/qiskit-nature) ⭐ 400 | 🐛 61 | 🌐 Python | 📅 2026-08-13 - Quantum Chemistry including ground state, excited states and dipole moment calculations.
 * [Grove](https://github.com/rigetticomputing/grove) ⚠️ Archived - Quantum algorithms implemented using [Rigetti](https://www.rigetti.com/)'s [pyQuil](https://github.com/rigetticomputing/pyquil) ⭐ 1,499 | 🐛 252 | 🌐 Python | 📅 2026-11-24.
-* [ReCirq](https://github.com/quantumlib/ReCirq) ⭐ 308 | 🐛 19 | 🌐 Python | 📅 2026-11-24 - Modules for running quantum computing applications and experiments through [Cirq](https://github.com/quantumlib/Cirq) ⭐ 5,105 | 🐛 116 | 🌐 Python | 📅 2026-11-26.
+* [ReCirq](https://github.com/quantumlib/ReCirq) ⭐ 308 | 🐛 19 | 🌐 Python | 📅 2026-11-24 - Modules for running quantum computing applications and experiments through [Cirq](https://github.com/quantumlib/Cirq) ⭐ 5,105 | 🐛 122 | 🌐 Python | 📅 2026-12-01.
 * [OpenQAOA](https://github.com/entropicalabs/openqaoa) ⭐ 144 | 🐛 25 | 🌐 Python | 📅 2024-08-29 - Multi-backend SDK to create, customise and execute QAOA on NISQ devices and simulators.
 * [Quantum TSP](https://github.com/mstechly/quantum_tsp_tutorials) ⭐ 107 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-06-25 - Tutorials on solving Travelling Salesman Problem using quantum computing (QAOA).
 * [QuantumFlow](https://github.com/rigetti/quantumflow) ⚠️ Archived - Quantum Algorithms Development Toolkit e.g. allowing for backpropagation with QAOA.
-* [FermiLib](https://github.com/ProjectQ-Framework/FermiLib) ⭐ 90 | 🐛 4 | 🌐 Python | 📅 2018-05-04 - Software for analyzing fermionic quantum simulation algorithms with [ProjectQ](https://github.com/ProjectQ-Framework/ProjectQ) ⭐ 974 | 🐛 47 | 🌐 Python | 📅 2026-11-16.
+* [FermiLib](https://github.com/ProjectQ-Framework/FermiLib) ⭐ 90 | 🐛 4 | 🌐 Python | 📅 2018-05-04 - Software for analyzing fermionic quantum simulation algorithms with [ProjectQ](https://github.com/ProjectQ-Framework/ProjectQ) ⭐ 974 | 🐛 47 | 🌐 Python | 📅 2026-11-30.
 * [QFog](https://github.com/artiste-qb-net/quantum-fog) ⭐ 79 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2023-02-13 - Framework for analyzing both classical and quantum Bayesian Networks.
 * [VQF](https://github.com/mstechly/vqf) ⭐ 55 | 🐛 2 | 🌐 Python | 📅 2026-04-13 - Implementation of Variational Quantum Factoring algorithm (in pyQuil)
 * [Quantum\_Edward](https://github.com/artiste-qb-net/Quantum_Edward) ⭐ 50 | 🐛 11 | 🌐 Python | 📅 2018-11-07 - Python tools for supervised learning by Quantum Neural Networks
@@ -305,7 +305,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 * [Qualtran](https://qualtran.readthedocs.io/en/latest/) - A library for expressing and analyzing Fault Tolerant Quantum algorithms.
 * [Tensorflow Quantum](https://www.tensorflow.org/quantum) - Library for hybrid quantum-classical machine learning.
 * [XACC Examples](https://github.com/ORNL-QCI/xacc-examples) - Example code using [XACC](https://github.com/ORNL-QCI/xacc) ⭐ 3 | 🐛 7 | 🌐 C++ | 📅 2025-01-17 for quantum computing.
-* [XACC QChem](https://github.com/ORNL-QCI/xacc-qchem-benchmarks) - QPU Benchmarks for Quantum Chemistry via [XACC](https://github.com/ORNL-QCI/xacc) ⭐ 3 | 🐛 7 | 🌐 C++ | 📅 2025-01-17, [Psi4](http://www.psicode.org/) and [OpenFermion](https://github.com/quantumlib/OpenFermion) ⭐ 1,752 | 🐛 26 | 🌐 Python | 📅 2026-11-22.
+* [XACC QChem](https://github.com/ORNL-QCI/xacc-qchem-benchmarks) - QPU Benchmarks for Quantum Chemistry via [XACC](https://github.com/ORNL-QCI/xacc) ⭐ 3 | 🐛 7 | 🌐 C++ | 📅 2025-01-17, [Psi4](http://www.psicode.org/) and [OpenFermion](https://github.com/quantumlib/OpenFermion) ⭐ 1,752 | 🐛 27 | 🌐 Python | 📅 2026-11-22.
 
 **Q#**
 
@@ -315,10 +315,10 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **C++**
 
-* [TKET](https://github.com/CQCL/tket) ⭐ 319 | 🐛 99 | 🌐 C++ | 📅 2026-11-27 - C++ library for placement, routing, and optimization of quantum circuits (developed by Quantinuum).
-* [Catalyst](https://github.com/PennyLaneAI/catalyst) ⭐ 247 | 🐛 356 | 🌐 Python | 📅 2026-11-30 - AOT/JIT compiler for hybrid quantum computing beyond NISQ. Written in MLIR. Python frontend via [PennyLane](https://pennylane.ai).
+* [TKET](https://github.com/CQCL/tket) ⭐ 319 | 🐛 98 | 🌐 C++ | 📅 2026-11-30 - C++ library for placement, routing, and optimization of quantum circuits (developed by Quantinuum).
+* [Catalyst](https://github.com/PennyLaneAI/catalyst) ⭐ 247 | 🐛 362 | 🌐 Python | 📅 2026-12-01 - AOT/JIT compiler for hybrid quantum computing beyond NISQ. Written in MLIR. Python frontend via [PennyLane](https://pennylane.ai).
 * [ScaffCC](https://github.com/epiqc/ScaffCC) ⭐ 202 | 🐛 8 | 🌐 C++ | 📅 2021-09-28 - Compilation, analysis and optimization framework for the Scaffold quantum programming language.
-* [MQT QMAP](https://github.com/cda-tum/mqt-qmap) ⭐ 151 | 🐛 6 | 🌐 C++ | 📅 2026-11-30 - Quantum circuit mapping. Clifford synthesis. Compilation for neutral atom architectures. Compatible with Qiskit through the [`mqt.qmap`](https://pypi.org/p/mqt.qmap) Python package.
+* [MQT QMAP](https://github.com/cda-tum/mqt-qmap) ⭐ 151 | 🐛 5 | 🌐 C++ | 📅 2026-12-01 - Quantum circuit mapping. Clifford synthesis. Compilation for neutral atom architectures. Compatible with Qiskit through the [`mqt.qmap`](https://pypi.org/p/mqt.qmap) Python package.
 * [tweedledum](https://github.com/boschmitt/tweedledum) ⭐ 109 | 🐛 29 | 🌐 C++ | 📅 2026-07-16 - C++17 library for analysis, compilation/synthesis, and optimization of quantum circuits.
 * [MQT SyReC](https://github.com/cda-tum/mqt-syrec) ⭐ 39 | 🐛 20 | 🌐 C++ | 📅 2026-11-30 - HDL-based synthesis of reversible circuits for optimized circuit designs.
 * [QCOR](https://github.com/ORNL-QCI/qcor) ⭐ 11 | 🐛 0 | 📅 2021-12-20 - C++ language extension and associated compiler implementation for hybrid quantum-classical programming.
@@ -333,11 +333,11 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [Qiskit Terra](https://github.com/Qiskit/qiskit-terra) ⭐ 8,004 | 🐛 1,122 | 🌐 Python | 📅 2026-11-30 - Python library for quantum circuit rewriting and optimization (supported by IBM).
-* [PyZX](https://github.com/Quantomatic/pyzx) ⭐ 559 | 🐛 30 | 🌐 OpenQASM | 📅 2026-11-27 - Python library for quantum circuit rewriting and optimisation using the ZX-calculus.
-* [Mitiq](https://github.com/unitaryfoundation/mitiq) ⭐ 448 | 🐛 111 | 🌐 Python | 📅 2026-11-27 - Cross-platform, quantum error mitigation toolkit and compiler from [Unitary Foundation](https://unitary.foundation/).
+* [Qiskit Terra](https://github.com/Qiskit/qiskit-terra) ⭐ 8,006 | 🐛 1,124 | 🌐 Python | 📅 2026-12-01 - Python library for quantum circuit rewriting and optimization (supported by IBM).
+* [PyZX](https://github.com/Quantomatic/pyzx) ⭐ 560 | 🐛 27 | 🌐 OpenQASM | 📅 2026-11-30 - Python library for quantum circuit rewriting and optimisation using the ZX-calculus.
+* [Mitiq](https://github.com/unitaryfoundation/mitiq) ⭐ 448 | 🐛 112 | 🌐 Python | 📅 2026-11-27 - Cross-platform, quantum error mitigation toolkit and compiler from [Unitary Foundation](https://unitary.foundation/).
 * [Qubiter](https://github.com/artiste-qb-net/qubiter) ⭐ 120 | 🐛 41 | 🌐 HTML | 📅 2023-12-25 - Quantum compiler with Python wrapper for [LAPACK's CS Decomposition](http://www.netlib.org/lapack/README-CSD.html) to build a binary tree of matrices.
-* [MQT Predictor](https://github.com/cda-tum/mqt-predictor) ⭐ 92 | 🐛 25 | 🌐 Python | 📅 2026-11-30 - RL-based compiler optimization. ML-based device selection. Available via the [`mqt.predictor`](https://pypi.org/p/mqt.predictor) Python package.
+* [MQT Predictor](https://github.com/cda-tum/mqt-predictor) ⭐ 92 | 🐛 25 | 🌐 Python | 📅 2026-12-01 - RL-based compiler optimization. ML-based device selection. Available via the [`mqt.predictor`](https://pypi.org/p/mqt.predictor) Python package.
 * [UCC](https://github.com/unitaryfoundation/ucc/) ⭐ 80 | 🐛 55 | 🌐 Python | 📅 2026-11-17 - Unitary Compiler Collection: frontend-agnostic open-source quantum compiler developed by Unitary Foundation.
 * [Qlasskit](https://github.com/dakk/qlasskit) ⭐ 75 | 🐛 11 | 🌐 Python | 📅 2026-11-23 - Compiler from Python language to quantum circuits and binary quadratic models.
 * [MQT IonShuttler](https://github.com/cda-tum/mqt-ion-shuttler) ⭐ 38 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - Exact and heuristic scheduling to manage ion movement within trapped-ion hardware.
@@ -353,7 +353,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Rust**
 
-* [TKET2](https://github.com/CQCL/tket2) ⭐ 65 | 🐛 211 | 🌐 Rust | 📅 2026-11-27 - Rewrite based toolkit for optimization of quantum programs (version 2 of the [TKET](https://github.com/CQCL/tket) ⭐ 319 | 🐛 99 | 🌐 C++ | 📅 2026-11-27 quantum compiler).
+* [TKET2](https://github.com/CQCL/tket2) ⭐ 65 | 🐛 212 | 🌐 Rust | 📅 2026-12-01 - Rewrite based toolkit for optimization of quantum programs (version 2 of the [TKET](https://github.com/CQCL/tket) ⭐ 319 | 🐛 98 | 🌐 C++ | 📅 2026-11-30 quantum compiler).
 * [LIFT](https://github.com/rustnew/Lift) ⭐ 8 | 🐛 0 | 🌐 Rust | 📅 2026-11-15 - Unified compiler framework for AI and quantum computing; its quantum front covers gate decomposition, noise-aware scheduling, qubit layout mapping, real qubit routing (SWAP + BFS), and OpenQASM 3.0 export. Published on [crates.io](https://crates.io/crates/lift-core).
 
 **Common Lisp**
@@ -381,8 +381,8 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 59 | 🌐 Python | 📅 2026-11-27 - Qibo provides a platform agnostic quantum hardware control module with drivers for multiple instruments.
-* [Krotov](https://github.com/qucontrol/krotov) ⭐ 83 | 🐛 10 | 🌐 Python | 📅 2025-02-25 - Python implementation of Krotov's method for quantum optimal control.
+* [Qibo](https://github.com/qiboteam/qibo) ⭐ 370 | 🐛 60 | 🌐 Python | 📅 2026-11-27 - Qibo provides a platform agnostic quantum hardware control module with drivers for multiple instruments.
+* [Krotov](https://github.com/qucontrol/krotov) ⭐ 82 | 🐛 10 | 🌐 Python | 📅 2025-02-25 - Python implementation of Krotov's method for quantum optimal control.
 * [C3](https://github.com/q-optimize/c3) ⭐ 74 | 🐛 50 | 🌐 Python | 📅 2024-03-05 - Open-loop, closed-loop and automated Control, Calibration and Characterization of quantum devices.
 * [Quanlse](https://github.com/baidu/Quanlse) ⭐ 44 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2021-12-22 - Quanlse provides quantum control solutions via a cloud SDK, developed by [Baidu Quantum](https://research.baidu.com/Research_Areas/index-view?id=75).
 * [gradpulse](https://github.com/PureStateLabs/gradpulse) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-01 - Differentiable, multi-solver-validated pulse optimizer for open-system superconducting-gate fidelities.
@@ -398,7 +398,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **C++**
 
-* [Tesseract Decoder](https://github.com/quantumlib/tesseract-decoder) ⭐ 123 | 🐛 32 | 🌐 C++ | 📅 2026-11-17 - Most Likely Error decoder designed for Low Density Parity Check (LDPC) quantum error-correcting codes.
+* [Tesseract Decoder](https://github.com/quantumlib/tesseract-decoder) ⭐ 123 | 🐛 32 | 🌐 C++ | 📅 2026-11-30 - Most Likely Error decoder designed for Low Density Parity Check (LDPC) quantum error-correcting codes.
 
 **Julia**
 
@@ -406,20 +406,20 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [PyMatching](https://github.com/oscarhiggott/PyMatching) ⭐ 378 | 🐛 33 | 🌐 C++ | 📅 2026-05-22 - Python package for decoding quantum error correcting codes with minimum-weight perfect matching.
-* [MQT QECC](https://github.com/cda-tum/mqt-qecc) ⭐ 242 | 🐛 28 | 🌐 Python | 📅 2026-11-30 - Synthesis of fault-tolerant circuits. Decoders. Automatic Application of error correcting codes. Available via the [`mqt.qecc`](https://pypi.org/p/mqt.qecc) Python package.
-* [Qiskit Experiments](https://github.com/Qiskit-Extensions/qiskit-experiments) ⭐ 198 | 🐛 145 | 🌐 Python | 📅 2026-09-10 - Python package for quantum error correction experiments (supported by IBM).
-* [Tesseract Decoder](https://github.com/quantumlib/tesseract-decoder) ⭐ 123 | 🐛 32 | 🌐 C++ | 📅 2026-11-17 - Most Likely Error decoder designed for Low Density Parity Check (LDPC) quantum error-correcting codes.
+* [PyMatching](https://github.com/oscarhiggott/PyMatching) ⭐ 378 | 🐛 34 | 🌐 C++ | 📅 2026-05-22 - Python package for decoding quantum error correcting codes with minimum-weight perfect matching.
+* [MQT QECC](https://github.com/cda-tum/mqt-qecc) ⭐ 242 | 🐛 23 | 🌐 Python | 📅 2026-12-01 - Synthesis of fault-tolerant circuits. Decoders. Automatic Application of error correcting codes. Available via the [`mqt.qecc`](https://pypi.org/p/mqt.qecc) Python package.
+* [Qiskit Experiments](https://github.com/Qiskit-Extensions/qiskit-experiments) ⭐ 198 | 🐛 142 | 🌐 Python | 📅 2026-09-10 - Python package for quantum error correction experiments (supported by IBM).
+* [Tesseract Decoder](https://github.com/quantumlib/tesseract-decoder) ⭐ 123 | 🐛 32 | 🌐 C++ | 📅 2026-11-30 - Most Likely Error decoder designed for Low Density Parity Check (LDPC) quantum error-correcting codes.
 * [qecsim](https://github.com/qecsim/qecsim) ⭐ 97 | 🐛 1 | 🌐 Python | 📅 2021-08-05 - Python package for simulating quantum error correction using stabilizer codes.
 * [Qsurface](https://github.com/watermarkhu/qsurface) ⭐ 83 | 🐛 20 | 🌐 Python | 📅 2026-11-23 - Python package for simulation and visualization of quantum error-correction on surface codes.
-* [Chromobius](https://github.com/quantumlib/chromobius) ⭐ 48 | 🐛 2 | 🌐 Python | 📅 2026-11-02 - Python implementation of a "mobius decoder" for color codes used in quantum error correction.
+* [Chromobius](https://github.com/quantumlib/chromobius) ⭐ 48 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - Python implementation of a "mobius decoder" for color codes used in quantum error correction.
 * [autoq-qec](https://github.com/Ronaldoengenhariadacomputacao/autoq-qec) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-20 - Multi-code fault-tolerant QEC resource estimator for arbitrary Qiskit circuits (Surface Code, Floquet Code, Bacon-Shor, Steane).
 
 ## Quantum and post-quantum cryptography
 
 **C**
 
-* [liboqs](https://github.com/open-quantum-safe/liboqs) ⭐ 3,143 | 🐛 156 | 🌐 C | 📅 2026-11-29 - C library for quantum-resistant cryptographic algorithms.
+* [liboqs](https://github.com/open-quantum-safe/liboqs) ⭐ 3,145 | 🐛 157 | 🌐 C | 📅 2026-11-30 - C library for quantum-resistant cryptographic algorithms.
 * [PQClean](https://github.com/PQClean/PQClean) ⚠️ Archived - Clean, portable, tested implementations of post-quantum cryptography.
 * [openssl](https://github.com/open-quantum-safe/openssl) ⚠️ Archived - OpenSSL with quantum-safe cryptographic algorithms.
 * [openssh](https://github.com/open-quantum-safe/openssh-portable) ⭐ 241 | 🐛 8 | 🌐 C | 📅 2026-11-19 - OpenSSH with quantum-safe key exchange algorithms.
@@ -445,7 +445,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 **Python**
 
 * [ARTIQ](https://github.com/m-labs/artiq) ⚠️ Archived - Next-generation control system for quantum information experiments.
-* [QCoDeS](https://github.com/QCoDeS/Qcodes) ⭐ 471 | 🐛 259 | 🌐 Python | 📅 2026-11-27 - Python-based data acquisition framework for quantum experiments.
+* [QCoDeS](https://github.com/QCoDeS/Qcodes) ⭐ 471 | 🐛 259 | 🌐 Python | 📅 2026-12-01 - Python-based data acquisition framework for quantum experiments.
 * [Qiskit Metal](https://github.com/Qiskit/qiskit-metal) ⭐ 438 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Quantum hardware design and analysis.
 * [scqubits](https://github.com/scqubits/scqubits) ⭐ 287 | 🐛 25 | 🌐 Python | 📅 2026-11-24 - Simulating superconducting qubits, obtaining energy spectra, plotting energy levels and more.
 * [PyRPL](https://github.com/lneuhaus/pyrpl) ⭐ 221 | 🐛 106 | 🌐 HTML | 📅 2026-11-13 - Turn your RedPitaya into a powerful DSP device, suitable as a digital lockbox and measurement device in quantum optics.
@@ -465,7 +465,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Board games**
 
-* [Entanglion](https://github.com/Entanglion/entanglion) ⭐ 480 | 🐛 4 | 📅 2023-06-30 - The world's first open source quantum computing board game. For 2 players.
+* [Entanglion](https://github.com/Entanglion/entanglion) ⭐ 481 | 🐛 0 | 📅 2026-11-30 - The world's first open source quantum computing board game. For 2 players.
 * [Unitary](https://github.com/quantumlib/unitary) ⭐ 45 | 🐛 27 | 🌐 OpenQASM | 📅 2026-11-01 - API library providing common operations for adding quantum behaviors to games.
 
 **C++**
@@ -483,7 +483,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 * [Quantum Battleships](https://github.com/decodoku/Battleships_with_complementary_measurements) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2018-02-02 - [Playing battleships with quantum measurements](https://medium.com/@decodoku/how-to-program-a-quantum-computer-part-2-f0d3eee872fe).
 * [bloqit](https://github.com/kelzheng/bloqit) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2020-02-01 - Tiny qubit duel for your smart phone.
 * [SudoQ](https://github.com/subwayHareArmy/SudoQ) ⭐ 6 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2019-10-07 - Sudoku solver that leverages a D-Wave Quantum Annealer.
-* [Quantum Nematode](https://github.com/SyntheticBrains/nematode) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - C. elegans navigation simulation using quantum variational circuits.
+* [Quantum Nematode](https://github.com/SyntheticBrains/nematode) ⭐ 4 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - C. elegans navigation simulation using quantum variational circuits.
 * [QiskitBlocks](https://content.luanti.org/packages/javafxpert/qiskitblocks/) - Game that teaches quantum computing using Qiskit in a Minetest block world.
 
 **Python & JavaScript**
@@ -508,8 +508,8 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 **C++**
 
 * [MQT QCEC](https://github.com/cda-tum/mqt-qcec) ⭐ 124 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - Equivalence checking of quantum circuits. Verifying compilation flows. Available via the [`mqt.qcec`](https://pypi.org/p/mqt.qcec) package and fully compatible with Qiskit.
+* [MQT DDVis](https://github.com/cda-tum/mqt-ddvis) ⭐ 28 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 - Installation-free web-tool that visualizes quantum decision diagrams for classical simulation and verification. Hosted at <https://www.cda.cit.tum.de/app/ddvis/>.
 * [MQT QuSAT](https://github.com/cda-tum/mqt-qusat) ⭐ 28 | 🐛 2 | 🌐 C++ | 📅 2026-11-30 - Encoding and equivalence checking of Clifford circuits using satisfiablity testing (SAT).
-* [MQT DDVis](https://github.com/cda-tum/mqt-ddvis) ⭐ 27 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30 - Installation-free web-tool that visualizes quantum decision diagrams for classical simulation and verification. Hosted at <https://www.cda.cit.tum.de/app/ddvis/>.
 * [MQT Debugger](https://github.com/cda-tum/mqt-debugger) ⭐ 22 | 🐛 13 | 🌐 C++ | 📅 2026-11-30 - Debugging quantum circuits with IDE integration based on DAP server.
 
 **Java**
@@ -523,9 +523,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 
-* [Covalent](https://github.com/AgnostiqHQ/covalent) ⭐ 869 | 🐛 99 | 🌐 Python | 📅 2026-11-16 - Tool for running high performance/quantum workflows on advanced computing hardwares.
-* [toqito](https://github.com/vprusso/toqito) ⭐ 296 | 🐛 6 | 🌐 Python | 📅 2026-11-24 - Framework to study problems pertaining to entanglement theory, nonlocal games, and other aspects of quantum information.
-* [MQT Bench](https://github.com/cda-tum/mqt-bench) ⭐ 136 | 🐛 15 | 🌐 Python | 📅 2026-11-30 - Quantum circuit benchmark suite providing benchmark algorithms for different compilation levels. Web application hosted at <https://www.cda.cit.tum.de/mqtbench/>. Also available via the [`mqt.bench`](https://pypi.org/p/mqt.bench) Python package.
+* [Covalent](https://github.com/AgnostiqHQ/covalent) ⭐ 870 | 🐛 99 | 🌐 Python | 📅 2026-11-16 - Tool for running high performance/quantum workflows on advanced computing hardwares.
+* [toqito](https://github.com/vprusso/toqito) ⭐ 296 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Framework to study problems pertaining to entanglement theory, nonlocal games, and other aspects of quantum information.
+* [MQT Bench](https://github.com/cda-tum/mqt-bench) ⭐ 136 | 🐛 14 | 🌐 Python | 📅 2026-12-01 - Quantum circuit benchmark suite providing benchmark algorithms for different compilation levels. Web application hosted at <https://www.cda.cit.tum.de/mqtbench/>. Also available via the [`mqt.bench`](https://pypi.org/p/mqt.bench) Python package.
 * [ZXLive](https://github.com/Quantomatic/zxlive) ⭐ 109 | 🐛 63 | 🌐 Python | 📅 2026-11-19 - GUI editor for ZX diagrams.
 * [orqviz](https://github.com/zapatacomputing/orqviz) ⭐ 95 | 🐛 2 | 🌐 Python | 📅 2023-12-18 - Library to easily visualize the loss landscape of variational quantum algorithms.
 * [QUARK](https://github.com/QUARK-framework/QUARK) ⭐ 73 | 🐛 7 | 🌐 Python | 📅 2025-07-30 - Framework for Quantum Computing Application Benchmarking.
@@ -563,9 +563,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 *2+ years of inactivity. Feel free to reanimate, document and contribute to some of this work!*
 
-* [Qiskit Tutorial](https://github.com/QISKit/qiskit-tutorial) ⚠️ Archived - Jupyter notebook filled with tutorials for [Qiskit](https://github.com/QISKit/qiskit) ⭐ 8,004 | 🐛 1,122 | 🌐 Python | 📅 2026-11-30.
+* [Qiskit Tutorial](https://github.com/QISKit/qiskit-tutorial) ⚠️ Archived - Jupyter notebook filled with tutorials for [Qiskit](https://github.com/QISKit/qiskit) ⭐ 8,006 | 🐛 1,124 | 🌐 Python | 📅 2026-12-01.
 * [QuSim](https://github.com/adamisntdead/QuSimPy) ⭐ 726 | 🐛 2 | 🌐 Python | 📅 2021-06-04 - Ideal noise-free multi-qubit simulator written in 150 lines of code.
-* [Qiskit Aqua](https://github.com/Qiskit/qiskit-aqua) ⚠️ Archived - Library of various quantum algorithm implemented with [Qiskit](https://github.com/Qiskit/qiskit) ⭐ 8,004 | 🐛 1,122 | 🌐 Python | 📅 2026-11-30.
+* [Qiskit Aqua](https://github.com/Qiskit/qiskit-aqua) ⚠️ Archived - Library of various quantum algorithm implemented with [Qiskit](https://github.com/Qiskit/qiskit) ⭐ 8,006 | 🐛 1,124 | 🌐 Python | 📅 2026-12-01.
 * [qiskit-ignis](https://github.com/qiskit/qiskit-ignis) ⚠️ Archived - Tools for quantum hardware verification, noise characterization, and error correction.
 * [Qiskit-JS](https://github.com/Qiskit/qiskit-js) ⚠️ Archived - [Quantum information software kit](https://qiskit.org/) for JavaScript (supported by IBM).
 * [8Q](https://github.com/Spooky-Manufacturing/8Q) ⭐ 102 | 🐛 4 | 🌐 Python | 📅 2022-05-02 - 8 Qbit, Photonic Quantum Computer.
@@ -603,4 +603,4 @@ To the extent possible under law, the Quantum Open Source Foundation has waived 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
